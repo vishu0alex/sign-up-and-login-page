@@ -1,0 +1,206 @@
+/* =======================
+   General Page Styles
+======================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0 20px;
+    color: #333;
+}
+
+h1, h2, h3 {
+    margin: 10px 0;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =======================
+   Buttons
+======================= */
+button, .btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 4px 0;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover, .btn:hover {
+    opacity: 0.9;
+}
+
+/* Primary buttons */
+.btn-primary {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Danger buttons */
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #a71d2a;
+}
+
+/* Success buttons */
+.btn-success {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.btn-success:hover {
+    background-color: #1e7e34;
+}
+
+/* Secondary buttons */
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #495057;
+}
+
+/* =======================
+   Forms
+======================= */
+form input, form textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    margin: 4px 0 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+form input[type="file"] {
+    padding: 3px;
+}
+
+form button {
+    width: auto;
+}
+
+/* =======================
+   Profile Page
+======================= */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.profile-header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #007bff;
+}
+
+/* =======================
+   Posts Feed
+======================= */
+.post {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.post img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: block;
+}
+
+.post .small {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+/* Post buttons */
+.post .btn-like {
+    background-color: #007bff;
+    color: white;
+}
+
+.post .btn-like:hover {
+    background-color: #0056b3;
+}
+
+.post .btn-dislike {
+    background-color: #dc3545;
+    color: white;
+}
+
+.post .btn-dislike:hover {
+    background-color: #a71d2a;
+}
+
+.post .delete-post {
+    background-color: #6c757d;
+    color: white;
+}
+
+.post .delete-post:hover {
+    background-color: #495057;
+}
+
+/* =======================
+   Responsive & Layout
+======================= */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 10px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Error / success messages */
+.error {
+    color: #dc3545;
+    margin-bottom: 10px;
+}
+
+.success {
+    color: #28a745;
+    margin-bottom: 10px;
+}
+
+/* Home page links */
+.home-links {
+    margin-top: 20px;
+}
+
+.home-links a {
+    margin-right: 15px;
+}
